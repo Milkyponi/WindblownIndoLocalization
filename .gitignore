@@ -1,0 +1,7 @@
+TIMPA_KE_FOLDER_GAME/
+*.zip
+*.bundle
+catalog.bin
+*.bak
+.DS_Store
+Thumbs.db

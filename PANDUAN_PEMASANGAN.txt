@@ -1,0 +1,63 @@
+====================================================================
+  WINDBLOWN — MOD LOKALISASI BAHASA INDONESIA (v1.0.0)
+  Oleh: Milky Brain Localization (https://trakteer.id/milkyponi)
+  Target Build: Steam AppID 1911610 / BuildID 27257348 (Unity 6)
+====================================================================
+
+1. CAKUPAN MOD
+--------------
+- Kebijakan Bahasa: English UI / Indonesian Dialogue & Descriptions.
+- Diterjemahkan 100% (5.182 string berubah lintas 13 tabel):
+  * Seluruh dialog cerita utama, NPC Ark, barks, quest, biome,
+    Sanctuary, Tempest, Vortex Eye, hingga Ending.
+  * Seluruh lore memori skin/senjata/trinket & surat Codex/Laporan.
+  * Deskripsi efek Gifts/Boons, Weapons, Trinkets, Permanent Upgrades,
+    Tooltips status, Tutorial & tips loading screen, Objektif & pilihan
+    bicara NPC, Notifikasi, dan Deskripsi Achievement.
+- Tetap English Original (untuk kemudahan panduan build & wiki):
+  * Seluruh menu utama, Settings, kontrol input, HUD tombol pendek,
+    dan nama senjata/trinket/Gift/status efek/biome/difficulty.
+- Tanpa mod loader (BepInEx/MelonLoader tidak diperlukan), ringan,
+  aman di Windows, Linux/Proton, dan Steam Deck.
+
+2. CARA PEMASANGAN (PILIH SALAH SATU)
+-------------------------------------
+[A] OTOMATIS VIA KY-MOD CATALOG (Paling Disarankan)
+    Buka aplikasi KY-Mod Catalog -> cari "Windblown" -> klik Install.
+    Backup & validasi versi build berjalan otomatis.
+
+[B] SKRIP 1-KLIK (WINDOWS / LINUX / STEAM DECK)
+    1. Ekstrak seluruh isi file .zip ini ke folder sementara.
+    2. Windows  : Klik ganda "INSTALL.bat", lalu pilih [1].
+    3. Linux / Steam Deck : Jalankan "bash INSTALL.sh", lalu pilih [1].
+    4. Jalankan game dengan bahasa English (default) — langsung aktif!
+
+[C] PEMASANGAN MANUAL (DROP-IN)
+    1. Buka folder instalasi Windblown (Steam -> klik kanan Windblown ->
+       Manage -> Browse local files).
+    2. Cadangkan (backup) dulu 2 file asli berikut:
+       - Windblown_Data/StreamingAssets/aa/catalog.bin
+       - Windblown_Data/StreamingAssets/aa/StandaloneWindows64/0481485bfe25b93ca9ae06f53c853b2f.bundle
+    3. Salin folder "Windblown_Data" dari dalam "TIMPA_KE_FOLDER_GAME/"
+       ke folder root instalasi Windblown, lalu pilih Replace/Timpa.
+
+3. CARA UNINSTALL / ROLLBACK
+----------------------------
+- Via skrip: Jalankan INSTALL.bat / INSTALL.sh lalu pilih [2].
+- Manual   : Kembalikan file .orig.bak, ATAU klik kanan Windblown di
+             Steam -> Properties -> Installed Files ->
+             Verify integrity of game files.
+
+4. CATATAN UPDATE EARLY ACCESS
+------------------------------
+Karena Windblown berstatus Early Access, patch resmi developer akan
+menimpa catalog.bin dan kemungkinan mengubah hash bundle. JANGAN timpa
+paksa mod versi lama ke build game yang lebih baru jika INSTALL.bat /
+KY-Mod Catalog memberi peringatan ketidakcocokan versi — cek selalu
+rilis terbaru di:
+https://github.com/Milkyponi/WindblownIndoLocalization/releases
+
+5. DUKUNG PROYEK INI
+--------------------
+Trakteer: https://trakteer.id/milkyponi
+====================================================================
