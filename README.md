@@ -49,8 +49,8 @@ Sebanyak **5.423 entri** lintas 13 tabel masuk cakupan lokalisasi (**5.182 strin
 
 ## Cara Pemasangan
 
-### Opsi 1 — Otomatis via KY-Mod Catalog (Disarankan)
-Buka aplikasi **KY-Mod Catalog**, cari **Windblown**, lalu klik **Install**. Aplikasi otomatis memeriksa kecocokan hash versi game, mencadangkan berkas vanilla, dan mendukung rollback 1-klik.
+### Opsi 1 — Otomatis via [KY-Mod Catalog](https://github.com/Milkyponi/KY-Mod-Catalog) (Disarankan)
+Buka aplikasi **[KY-Mod Catalog](https://github.com/Milkyponi/KY-Mod-Catalog)** (belum punya? unduh versi Windows/Linux di halaman [Releases KY-Mod Catalog](https://github.com/Milkyponi/KY-Mod-Catalog/releases)), cari **Windblown**, lalu klik **Install**. Aplikasi otomatis memeriksa kecocokan hash versi game, mencadangkan berkas vanilla, dan mendukung rollback 1-klik.
 
 ### Opsi 2 — Skrip 1-Klik (Windows / Linux / Steam Deck)
 1. Unduh arsip `.zip` rilis terbaru dari halaman **[Releases](https://github.com/Milkyponi/WindblownIndoLocalization/releases)**.

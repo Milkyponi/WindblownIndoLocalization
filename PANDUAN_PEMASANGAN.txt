@@ -23,7 +23,9 @@
 2. CARA PEMASANGAN (PILIH SALAH SATU)
 -------------------------------------
 [A] OTOMATIS VIA KY-MOD CATALOG (Paling Disarankan)
-    Buka aplikasi KY-Mod Catalog -> cari "Windblown" -> klik Install.
+    Unduh & buka aplikasi KY-Mod Catalog:
+    https://github.com/Milkyponi/KY-Mod-Catalog
+    Cari "Windblown" -> klik Install.
     Backup & validasi versi build berjalan otomatis.
 
 [B] SKRIP 1-KLIK (WINDOWS / LINUX / STEAM DECK)
